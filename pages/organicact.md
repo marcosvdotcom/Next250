@@ -4,9 +4,9 @@ layout: about
 permalink: /organicact.html
 ---
 
-{% include feature/image.html objectid="250_008" width="50" %}
-
 ## Organic Act of 1863 {#organic-act-of-1863}
+
+{% include feature/image.html objectid="250_008" width="50" %}
 
 ### Round I: Observe, Reflect, Question 
 
