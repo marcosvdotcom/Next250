@@ -1,4 +1,8 @@
-
+---
+title: About the Organic Act of 1863
+layout: about
+permalink: /organicact.html
+---
 ## Organic Act of 1863 {#organic-act-of-1863}
 
 ### Round I: Observe, Reflect, Question 
