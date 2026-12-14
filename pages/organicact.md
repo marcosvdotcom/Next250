@@ -3,7 +3,6 @@ title: About the Organic Act of 1863
 layout: about
 permalink: /organicact.html
 ---
-{% include feature/pdf.html objectid="250_008" width="50" %}
 
 {% include feature/image.html objectid="250_008" width="50" %}
 
