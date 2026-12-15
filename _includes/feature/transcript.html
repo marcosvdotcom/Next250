@@ -1,0 +1,20 @@
+{% assign item = site.data[site.metadata] | where: "objectid", include.objectid | first %}
+{% if item.object_transcript %}
+<details>
+<summary>Transcript: {{ item.title }}</summary>
+{% assign first = item.object_transcript | slice: 0 %}
+{% if first == "/" %}
+<pre style="white-space: pre-wrap; max-height: 20em; overflow-y: auto;" data-src="{{ item.object_transcript | relative_url }}">Loading transcript…</pre>
+<script>
+(function (box) {
+  fetch(box.dataset.src)
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function (text) { box.textContent = text; })
+    .catch(function (e) { box.textContent = "Could not load " + box.dataset.src + " (" + e.message + ")"; });
+})(document.currentScript.previousElementSibling);
+</script>
+{% else %}
+{{ item.object_transcript | markdownify }}
+{% endif %}
+</details>
+{% endif %}
