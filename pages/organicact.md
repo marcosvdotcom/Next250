@@ -7,7 +7,6 @@ permalink: /organicact.html
 ## Organic Act of 1863 {#organic-act-of-1863}
 
 {% include feature/image.html objectid="250_008" width="50" %}
-{% include feature/transcript.html objectid="250_008" %}
 
 ### Round I: Observe, Reflect, Question 
 
