@@ -12,7 +12,7 @@ H. J. Res. 1. Sixty-Sixth Congress of the United States of America At the First 
 
 Request to ratify 19th Amendment page 03
 
-The Honorable The Governor of the State of Idaho, Boise, Idaho. sir : Department of State washington. June 12, 1919. I have the honor to enclose a certified copy of a Reso- lution of Congress, entitled Joint Resolution Proposing an amendment to the Constitution extending the right of suf- frage to women. with the request that you cause it to be submitted to the Legislature of your State for such action as may be had, and that a certified copy of such action be communicated to the Secretary of State, as required by Section 205, Revised Statutes of the United States. ( See overleaf. ) An acknowledgment of the receipt of this communication is requested. I have the honor to be, Sir, enclosure : Your obedient servant, Joint Resolution as above. Frank J. Acting Secretary of State.
+The Honorable The Governor of the State of Idaho, Boise, Idaho. sir: Department of State washington. June 12, 1919. I have the honor to enclose a certified copy of a Reso- lution of Congress, entitled Joint Resolution Proposing an amendment to the Constitution extending the right of suf- frage to women. with the request that you cause it to be submitted to the Legislature of your State for such action as may be had, and that a certified copy of such action be communicated to the Secretary of State, as required by Section 205, Revised Statutes of the United States. ( See overleaf. ) An acknowledgment of the receipt of this communication is requested. I have the honor to be, Sir, enclosure: Your obedient servant, Joint Resolution as above. Frank J. Acting Secretary of State.
 
 Request to ratify 19th Amendment page 04
 
